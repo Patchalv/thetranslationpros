@@ -7,7 +7,13 @@
       "Bash(npx create-next-app@14 . --typescript --app --no-tailwind --no-eslint --no-src-dir --import-alias \"@/*\" --use-npm)",
       "Bash(npx create-next-app@14 temp-init --typescript --app --no-tailwind --no-eslint --no-src-dir --import-alias \"@/*\" --use-npm)",
       "Bash(npm run build:*)",
-      "Bash(npm install)"
+      "Bash(npm install)",
+      "Bash(tree:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd Google Search Console verification file\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git commit:*)",
+      "Bash(git -C /Users/patrickalvarez/Code/thetranslationpros status)",
+      "Bash(git -C /Users/patrickalvarez/Code/thetranslationpros diff)"
     ]
   }
 }
