@@ -1,0 +1,75 @@
+.form {
+  max-width: 100%;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 0;
+  font-family: 'Varela Round', sans-serif;
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+  background: var(--white);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #aaa;
+}
+
+.field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.field input[type='file'] {
+  border: none;
+  padding: 5px 0;
+  font-size: 0.85rem;
+}
+
+.checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.checkbox input {
+  margin-top: 4px;
+}
+
+.checkbox label {
+  font-size: 0.82rem;
+  color: var(--dark-gray);
+}
+
+.checkbox a {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
+.submit {
+  display: inline-block;
+  padding: 10px 40px;
+  border-radius: 50px;
+  background: transparent;
+  color: var(--orange);
+  font-family: 'Varela Round', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  border: 2px solid var(--orange);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submit:hover {
+  background: var(--orange);
+  color: var(--white);
+}

@@ -1,0 +1,123 @@
+.heroBanner {
+  position: relative;
+  height: 300px;
+  background: url('/images/about-hero.jpg') center center / cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.heroBanner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.heroText {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.heroText h1 {
+  font-size: 2.5rem;
+  color: var(--white);
+}
+
+/* About section */
+.about {
+  padding: 80px 20px;
+}
+
+.aboutInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.aboutHeading {
+  font-size: 2.2rem;
+  text-align: center;
+  color: var(--dark-gray);
+  margin-bottom: 0;
+}
+
+.underline {
+  width: 50px;
+  height: 3px;
+  background: var(--orange);
+  margin: 15px auto 30px;
+}
+
+.introText {
+  max-width: 800px;
+  margin: 0 auto 60px;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* Bio layout */
+.bio {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.bioLeft h2 {
+  font-size: 1.4rem;
+  color: var(--dark-gray);
+  margin-bottom: 5px;
+}
+
+.bioLeft p {
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+  margin-bottom: 20px;
+}
+
+.bioImage {
+  width: 180px;
+  border-radius: 0;
+}
+
+.bioRight p {
+  font-size: 0.92rem;
+  line-height: 1.85;
+  margin-bottom: 20px;
+  color: var(--dark-gray);
+}
+
+.bioRight a {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .heroBanner {
+    height: 200px;
+  }
+
+  .heroText h1 {
+    font-size: 1.8rem;
+  }
+
+  .bio {
+    grid-template-columns: 1fr;
+  }
+
+  .bioLeft {
+    text-align: center;
+  }
+
+  .bioImage {
+    margin: 0 auto;
+    display: block;
+  }
+
+  .about {
+    padding: 50px 15px;
+  }
+}

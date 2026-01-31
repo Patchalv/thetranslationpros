@@ -1,0 +1,33 @@
+.cta {
+  background: var(--orange);
+  padding: 40px 20px;
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.text h2 {
+  font-size: 1.3rem;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.text p {
+  font-size: 0.9rem;
+  color: var(--white);
+  opacity: 0.95;
+  max-width: 550px;
+}
+
+@media (max-width: 768px) {
+  .inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

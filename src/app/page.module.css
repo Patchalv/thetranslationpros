@@ -1,0 +1,143 @@
+.hero {
+  position: relative;
+  background: url('/images/hero-bg.png') center center / cover no-repeat;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 60px 20px;
+  width: 100%;
+}
+
+.heroText h1 {
+  font-size: 2.8rem;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 40px;
+  max-width: 400px;
+}
+
+.heroLine {
+  height: 4px;
+  background: var(--orange);
+}
+
+/* Expertise section - 3 columns */
+.expertise {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.expertiseInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.expertiseHeading {
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  color: var(--dark-gray);
+}
+
+.threeCol {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: left;
+}
+
+.colCard {
+  text-align: left;
+}
+
+.colIcon {
+  margin-bottom: 15px;
+  color: var(--orange);
+}
+
+.colIcon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.colCard h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: var(--dark-gray);
+}
+
+.colCard p {
+  font-size: 0.88rem;
+  line-height: 1.8;
+  color: var(--dark-gray);
+}
+
+.colCard a {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
+/* Contact Us CTA mid-page */
+.contactCta {
+  padding: 80px 20px;
+  background: var(--light-gray);
+  text-align: center;
+}
+
+.contactCtaInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.contactCta h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0;
+  color: var(--dark-gray);
+}
+
+.underline {
+  width: 50px;
+  height: 3px;
+  background: var(--orange);
+  margin: 15px auto 25px;
+}
+
+.contactCta p {
+  font-size: 0.95rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: var(--dark-gray);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .heroText h1 {
+    font-size: 2rem;
+  }
+
+  .threeCol {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise,
+  .contactCta {
+    padding: 50px 15px;
+  }
+
+  .expertiseHeading {
+    font-size: 1.6rem;
+  }
+}

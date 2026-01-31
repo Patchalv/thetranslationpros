@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:thetranslationpros.com)",
+      "Bash(python3 -c \" import sys, json for line in sys.stdin: try: obj = json.loads\\(line\\) if obj.get\\(''type''\\) == ''assistant'': msg = obj.get\\(''message'', {}\\) content = msg.get\\(''content'', []\\) for c in content: if isinstance\\(c, dict\\) and c.get\\(''type''\\) == ''text'': text = c[''text''] if len\\(text\\) > 100: print\\(text[:5000]\\) print\\(''---BREAK---''\\) except: pass \")",
+      "Bash(python3 -c \" import sys, json for line in sys.stdin: try: obj = json.loads\\(line\\) if obj.get\\(''type''\\) == ''assistant'': msg = obj.get\\(''message'', {}\\) content = msg.get\\(''content'', []\\) for c in content: if isinstance\\(c, dict\\) and c.get\\(''type''\\) == ''tool_use'' and c.get\\(''name''\\) == ''WebFetch'': print\\(c.get\\(''input'',{}\\).get\\(''url'',''''\\)\\) except: pass \")",
+      "Bash(npx create-next-app@14 . --typescript --app --no-tailwind --no-eslint --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npx create-next-app@14 temp-init --typescript --app --no-tailwind --no-eslint --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npm run build:*)",
+      "Bash(npm install)"
+    ]
+  }
+}
